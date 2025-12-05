@@ -1,0 +1,517 @@
+[
+  {
+    "code": "1",
+    "name": "Acura",
+    "categoria": "carros"
+  },
+  {
+    "code": "2",
+    "name": "Agrale",
+    "categoria": "carros"
+  },
+  {
+    "code": "3",
+    "name": "Alfa Romeo",
+    "categoria": "carros"
+  },
+  {
+    "code": "4",
+    "name": "AM Gen",
+    "categoria": "carros"
+  },
+  {
+    "code": "5",
+    "name": "Asia Motors",
+    "categoria": "carros"
+  },
+  {
+    "code": "189",
+    "name": "ASTON MARTIN",
+    "categoria": "carros"
+  },
+  {
+    "code": "6",
+    "name": "Audi",
+    "categoria": "carros"
+  },
+  {
+    "code": "207",
+    "name": "Baby",
+    "categoria": "carros"
+  },
+  {
+    "code": "7",
+    "name": "BMW",
+    "categoria": "carros"
+  },
+  {
+    "code": "8",
+    "name": "BRM",
+    "categoria": "carros"
+  },
+  {
+    "code": "123",
+    "name": "Bugre",
+    "categoria": "carros"
+  },
+  {
+    "code": "238",
+    "name": "BYD",
+    "categoria": "carros"
+  },
+  {
+    "code": "236",
+    "name": "CAB Motors",
+    "categoria": "carros"
+  },
+  {
+    "code": "10",
+    "name": "Cadillac",
+    "categoria": "carros"
+  },
+  {
+    "code": "245",
+    "name": "Caoa Chery",
+    "categoria": "carros"
+  },
+  {
+    "code": "161",
+    "name": "Caoa Chery/Chery",
+    "categoria": "carros"
+  },
+  {
+    "code": "11",
+    "name": "CBT Jipe",
+    "categoria": "carros"
+  },
+  {
+    "code": "136",
+    "name": "CHANA",
+    "categoria": "carros"
+  },
+  {
+    "code": "182",
+    "name": "CHANGAN",
+    "categoria": "carros"
+  },
+  {
+    "code": "12",
+    "name": "Chrysler",
+    "categoria": "carros"
+  },
+  {
+    "code": "13",
+    "name": "Citroën",
+    "categoria": "carros"
+  },
+  {
+    "code": "14",
+    "name": "Cross Lander",
+    "categoria": "carros"
+  },
+  {
+    "code": "241",
+    "name": "D2D Motors",
+    "categoria": "carros"
+  },
+  {
+    "code": "15",
+    "name": "Daewoo",
+    "categoria": "carros"
+  },
+  {
+    "code": "16",
+    "name": "Daihatsu",
+    "categoria": "carros"
+  },
+  {
+    "code": "246",
+    "name": "DFSK",
+    "categoria": "carros"
+  },
+  {
+    "code": "17",
+    "name": "Dodge",
+    "categoria": "carros"
+  },
+  {
+    "code": "147",
+    "name": "EFFA",
+    "categoria": "carros"
+  },
+  {
+    "code": "18",
+    "name": "Engesa",
+    "categoria": "carros"
+  },
+  {
+    "code": "19",
+    "name": "Envemo",
+    "categoria": "carros"
+  },
+  {
+    "code": "20",
+    "name": "Ferrari",
+    "categoria": "carros"
+  },
+  {
+    "code": "249",
+    "name": "FEVER",
+    "categoria": "carros"
+  },
+  {
+    "code": "21",
+    "name": "Fiat",
+    "categoria": "carros"
+  },
+  {
+    "code": "149",
+    "name": "Fibravan",
+    "categoria": "carros"
+  },
+  {
+    "code": "22",
+    "name": "Ford",
+    "categoria": "carros"
+  },
+  {
+    "code": "190",
+    "name": "FOTON",
+    "categoria": "carros"
+  },
+  {
+    "code": "170",
+    "name": "Fyber",
+    "categoria": "carros"
+  },
+  {
+    "code": "254",
+    "name": "GAC",
+    "categoria": "carros"
+  },
+  {
+    "code": "199",
+    "name": "GEELY",
+    "categoria": "carros"
+  },
+  {
+    "code": "23",
+    "name": "GM - Chevrolet",
+    "categoria": "carros"
+  },
+  {
+    "code": "153",
+    "name": "GREAT WALL",
+    "categoria": "carros"
+  },
+  {
+    "code": "24",
+    "name": "Gurgel",
+    "categoria": "carros"
+  },
+  {
+    "code": "240",
+    "name": "GWM",
+    "categoria": "carros"
+  },
+  {
+    "code": "152",
+    "name": "HAFEI",
+    "categoria": "carros"
+  },
+  {
+    "code": "214",
+    "name": "HITECH ELECTRIC",
+    "categoria": "carros"
+  },
+  {
+    "code": "25",
+    "name": "Honda",
+    "categoria": "carros"
+  },
+  {
+    "code": "26",
+    "name": "Hyundai",
+    "categoria": "carros"
+  },
+  {
+    "code": "27",
+    "name": "Isuzu",
+    "categoria": "carros"
+  },
+  {
+    "code": "208",
+    "name": "IVECO",
+    "categoria": "carros"
+  },
+  {
+    "code": "177",
+    "name": "JAC",
+    "categoria": "carros"
+  },
+  {
+    "code": "251",
+    "name": "Jaecoo",
+    "categoria": "carros"
+  },
+  {
+    "code": "28",
+    "name": "Jaguar",
+    "categoria": "carros"
+  },
+  {
+    "code": "29",
+    "name": "Jeep",
+    "categoria": "carros"
+  },
+  {
+    "code": "154",
+    "name": "JINBEI",
+    "categoria": "carros"
+  },
+  {
+    "code": "30",
+    "name": "JPX",
+    "categoria": "carros"
+  },
+  {
+    "code": "31",
+    "name": "Kia Motors",
+    "categoria": "carros"
+  },
+  {
+    "code": "32",
+    "name": "Lada",
+    "categoria": "carros"
+  },
+  {
+    "code": "171",
+    "name": "LAMBORGHINI",
+    "categoria": "carros"
+  },
+  {
+    "code": "33",
+    "name": "Land Rover",
+    "categoria": "carros"
+  },
+  {
+    "code": "34",
+    "name": "Lexus",
+    "categoria": "carros"
+  },
+  {
+    "code": "168",
+    "name": "LIFAN",
+    "categoria": "carros"
+  },
+  {
+    "code": "127",
+    "name": "LOBINI",
+    "categoria": "carros"
+  },
+  {
+    "code": "35",
+    "name": "Lotus",
+    "categoria": "carros"
+  },
+  {
+    "code": "140",
+    "name": "Mahindra",
+    "categoria": "carros"
+  },
+  {
+    "code": "36",
+    "name": "Maserati",
+    "categoria": "carros"
+  },
+  {
+    "code": "37",
+    "name": "Matra",
+    "categoria": "carros"
+  },
+  {
+    "code": "38",
+    "name": "Mazda",
+    "categoria": "carros"
+  },
+  {
+    "code": "211",
+    "name": "Mclaren",
+    "categoria": "carros"
+  },
+  {
+    "code": "39",
+    "name": "Mercedes-Benz",
+    "categoria": "carros"
+  },
+  {
+    "code": "40",
+    "name": "Mercury",
+    "categoria": "carros"
+  },
+  {
+    "code": "167",
+    "name": "MG",
+    "categoria": "carros"
+  },
+  {
+    "code": "156",
+    "name": "MINI",
+    "categoria": "carros"
+  },
+  {
+    "code": "41",
+    "name": "Mitsubishi",
+    "categoria": "carros"
+  },
+  {
+    "code": "42",
+    "name": "Miura",
+    "categoria": "carros"
+  },
+  {
+    "code": "250",
+    "name": "NETA",
+    "categoria": "carros"
+  },
+  {
+    "code": "43",
+    "name": "Nissan",
+    "categoria": "carros"
+  },
+  {
+    "code": "252",
+    "name": "Omoda",
+    "categoria": "carros"
+  },
+  {
+    "code": "44",
+    "name": "Peugeot",
+    "categoria": "carros"
+  },
+  {
+    "code": "45",
+    "name": "Plymouth",
+    "categoria": "carros"
+  },
+  {
+    "code": "46",
+    "name": "Pontiac",
+    "categoria": "carros"
+  },
+  {
+    "code": "47",
+    "name": "Porsche",
+    "categoria": "carros"
+  },
+  {
+    "code": "185",
+    "name": "RAM",
+    "categoria": "carros"
+  },
+  {
+    "code": "186",
+    "name": "RELY",
+    "categoria": "carros"
+  },
+  {
+    "code": "48",
+    "name": "Renault",
+    "categoria": "carros"
+  },
+  {
+    "code": "195",
+    "name": "Rolls-Royce",
+    "categoria": "carros"
+  },
+  {
+    "code": "49",
+    "name": "Rover",
+    "categoria": "carros"
+  },
+  {
+    "code": "50",
+    "name": "Saab",
+    "categoria": "carros"
+  },
+  {
+    "code": "51",
+    "name": "Saturn",
+    "categoria": "carros"
+  },
+  {
+    "code": "52",
+    "name": "Seat",
+    "categoria": "carros"
+  },
+  {
+    "code": "247",
+    "name": "SERES",
+    "categoria": "carros"
+  },
+  {
+    "code": "183",
+    "name": "SHINERAY",
+    "categoria": "carros"
+  },
+  {
+    "code": "157",
+    "name": "smart",
+    "categoria": "carros"
+  },
+  {
+    "code": "125",
+    "name": "SSANGYONG",
+    "categoria": "carros"
+  },
+  {
+    "code": "54",
+    "name": "Subaru",
+    "categoria": "carros"
+  },
+  {
+    "code": "55",
+    "name": "Suzuki",
+    "categoria": "carros"
+  },
+  {
+    "code": "165",
+    "name": "TAC",
+    "categoria": "carros"
+  },
+  {
+    "code": "56",
+    "name": "Toyota",
+    "categoria": "carros"
+  },
+  {
+    "code": "57",
+    "name": "Troller",
+    "categoria": "carros"
+  },
+  {
+    "code": "58",
+    "name": "Volvo",
+    "categoria": "carros"
+  },
+  {
+    "code": "59",
+    "name": "VW - VolksWagen",
+    "categoria": "carros"
+  },
+  {
+    "code": "163",
+    "name": "Wake",
+    "categoria": "carros"
+  },
+  {
+    "code": "120",
+    "name": "Walk",
+    "categoria": "carros"
+  },
+  {
+    "code": "253",
+    "name": "ZEEKR",
+    "categoria": "carros"
+  }
+]

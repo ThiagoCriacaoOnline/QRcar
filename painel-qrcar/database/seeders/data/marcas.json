@@ -1,0 +1,1269 @@
+[
+ {
+    "id": "1",
+    "nome": "Acura",
+    "categoria": "carros"  
+  },
+  {
+    "id": "2",
+    "nome": "Agrale",
+    "categoria": "carros"
+  },
+  {
+    "id": "3",
+    "nome": "Alfa Romeo",
+    "categoria": "carros"
+  },
+  {
+    "id": "4",
+    "nome": "AM Gen",
+    "categoria": "carros"
+  },
+  {
+    "id": "5",
+    "nome": "Asia Motors",
+    "categoria": "carros"
+  },
+  {
+    "id": "189",
+    "nome": "ASTON MARTIN",
+    "categoria": "carros"
+  },
+  {
+    "id": "6",
+    "nome": "Audi",
+    "categoria": "carros"
+  },
+  {
+    "id": "207",
+    "nome": "Baby",
+    "categoria": "carros"
+  },
+  {
+    "id": "7",
+    "nome": "BMW",
+    "categoria": "carros"
+  },
+  {
+    "id": "8",
+    "nome": "BRM",
+    "categoria": "carros"
+  },
+  {
+    "id": "123",
+    "nome": "Bugre",
+    "categoria": "carros"
+  },
+  {
+    "id": "238",
+    "nome": "BYD",
+    "categoria": "carros"
+  },
+  {
+    "id": "236",
+    "nome": "CAB Motors",
+    "categoria": "carros"
+  },
+  {
+    "id": "10",
+    "nome": "Cadillac",
+    "categoria": "carros"
+  },
+  {
+    "id": "245",
+    "nome": "Caoa Chery",
+    "categoria": "carros"
+  },
+  {
+    "id": "161",
+    "nome": "Caoa Chery/Chery",
+    "categoria": "carros"
+  },
+  {
+    "id": "11",
+    "nome": "CBT Jipe",
+    "categoria": "carros"
+  },
+  {
+    "id": "136",
+    "nome": "CHANA",
+    "categoria": "carros"
+  },
+  {
+    "id": "182",
+    "nome": "CHANGAN",
+    "categoria": "carros"
+  },
+  {
+    "id": "12",
+    "nome": "Chrysler",
+    "categoria": "carros"
+  },
+  {
+    "id": "13",
+    "nome": "Citroën",
+    "categoria": "carros"
+  },
+  {
+    "id": "14",
+    "nome": "Cross Lander",
+    "categoria": "carros"
+  },
+  {
+    "id": "241",
+    "nome": "D2D Motors",
+    "categoria": "carros"
+  },
+  {
+    "id": "15",
+    "nome": "Daewoo",
+    "categoria": "carros"
+  },
+  {
+    "id": "16",
+    "nome": "Daihatsu",
+    "categoria": "carros"
+  },
+  {
+    "id": "246",
+    "nome": "DFSK",
+    "categoria": "carros"
+  },
+  {
+    "id": "17",
+    "nome": "Dodge",
+    "categoria": "carros"
+  },
+  {
+    "id": "147",
+    "nome": "EFFA",
+    "categoria": "carros"
+  },
+  {
+    "id": "18",
+    "nome": "Engesa",
+    "categoria": "carros"
+  },
+  {
+    "id": "19",
+    "nome": "Envemo",
+    "categoria": "carros"
+  },
+  {
+    "id": "20",
+    "nome": "Ferrari",
+    "categoria": "carros"
+  },
+  {
+    "id": "249",
+    "nome": "FEVER",
+    "categoria": "carros"
+  },
+  {
+    "id": "21",
+    "nome": "Fiat",
+    "categoria": "carros"
+  },
+  {
+    "id": "149",
+    "nome": "Fibravan",
+    "categoria": "carros"
+  },
+  {
+    "id": "22",
+    "nome": "Ford",
+    "categoria": "carros"
+  },
+  {
+    "id": "190",
+    "nome": "FOTON",
+    "categoria": "carros"
+  },
+  {
+    "id": "170",
+    "nome": "Fyber",
+    "categoria": "carros"
+  },
+  {
+    "id": "254",
+    "nome": "GAC",
+    "categoria": "carros"
+  },
+  {
+    "id": "199",
+    "nome": "GEELY",
+    "categoria": "carros"
+  },
+  {
+    "id": "23",
+    "nome": "GM - Chevrolet",
+    "categoria": "carros"
+  },
+  {
+    "id": "153",
+    "nome": "GREAT WALL",
+    "categoria": "carros"
+  },
+  {
+    "id": "24",
+    "nome": "Gurgel",
+    "categoria": "carros"
+  },
+  {
+    "id": "240",
+    "nome": "GWM",
+    "categoria": "carros"
+  },
+  {
+    "id": "152",
+    "nome": "HAFEI",
+    "categoria": "carros"
+  },
+  {
+    "id": "214",
+    "nome": "HITECH ELECTRIC",
+    "categoria": "carros"
+  },
+  {
+    "id": "25",
+    "nome": "Honda",
+    "categoria": "carros"
+  },
+  {
+    "id": "26",
+    "nome": "Hyundai",
+    "categoria": "carros"
+  },
+  {
+    "id": "27",
+    "nome": "Isuzu",
+    "categoria": "carros"
+  },
+  {
+    "id": "208",
+    "nome": "IVECO",
+    "categoria": "carros"
+  },
+  {
+    "id": "177",
+    "nome": "JAC",
+    "categoria": "carros"
+  },
+  {
+    "id": "251",
+    "nome": "Jaecoo",
+    "categoria": "carros"
+  },
+  {
+    "id": "28",
+    "nome": "Jaguar",
+    "categoria": "carros"
+  },
+  {
+    "id": "29",
+    "nome": "Jeep",
+    "categoria": "carros"
+  },
+  {
+    "id": "154",
+    "nome": "JINBEI",
+    "categoria": "carros"
+  },
+  {
+    "id": "30",
+    "nome": "JPX",
+    "categoria": "carros"
+  },
+  {
+    "id": "31",
+    "nome": "Kia Motors",
+    "categoria": "carros"
+  },
+  {
+    "id": "32",
+    "nome": "Lada",
+    "categoria": "carros"
+  },
+  {
+    "id": "171",
+    "nome": "LAMBORGHINI",
+    "categoria": "carros"
+  },
+  {
+    "id": "33",
+    "nome": "Land Rover",
+    "categoria": "carros"
+  },
+  {
+    "id": "34",
+    "nome": "Lexus",
+    "categoria": "carros"
+  },
+  {
+    "id": "168",
+    "nome": "LIFAN",
+    "categoria": "carros"
+  },
+  {
+    "id": "127",
+    "nome": "LOBINI",
+    "categoria": "carros"
+  },
+  {
+    "id": "35",
+    "nome": "Lotus",
+    "categoria": "carros"
+  },
+  {
+    "id": "140",
+    "nome": "Mahindra",
+    "categoria": "carros"
+  },
+  {
+    "id": "36",
+    "nome": "Maserati",
+    "categoria": "carros"
+  },
+  {
+    "id": "37",
+    "nome": "Matra",
+    "categoria": "carros"
+  },
+  {
+    "id": "38",
+    "nome": "Mazda",
+    "categoria": "carros"
+  },
+  {
+    "id": "211",
+    "nome": "Mclaren",
+    "categoria": "carros"
+  },
+  {
+    "id": "39",
+    "nome": "Mercedes-Benz",
+    "categoria": "carros"
+  },
+  {
+    "id": "40",
+    "nome": "Mercury",
+    "categoria": "carros"
+  },
+  {
+    "id": "167",
+    "nome": "MG",
+    "categoria": "carros"
+  },
+  {
+    "id": "156",
+    "nome": "MINI",
+    "categoria": "carros"
+  },
+  {
+    "id": "41",
+    "nome": "Mitsubishi",
+    "categoria": "carros"
+  },
+  {
+    "id": "42",
+    "nome": "Miura",
+    "categoria": "carros"
+  },
+  {
+    "id": "250",
+    "nome": "NETA",
+    "categoria": "carros"
+  },
+  {
+    "id": "43",
+    "nome": "Nissan",
+    "categoria": "carros"
+  },
+  {
+    "id": "252",
+    "nome": "Omoda",
+    "categoria": "carros"
+  },
+  {
+    "id": "44",
+    "nome": "Peugeot",
+    "categoria": "carros"
+  },
+  {
+    "id": "45",
+    "nome": "Plymouth",
+    "categoria": "carros"
+  },
+  {
+    "id": "46",
+    "nome": "Pontiac",
+    "categoria": "carros"
+  },
+  {
+    "id": "47",
+    "nome": "Porsche",
+    "categoria": "carros"
+  },
+  {
+    "id": "185",
+    "nome": "RAM",
+    "categoria": "carros"
+  },
+  {
+    "id": "186",
+    "nome": "RELY",
+    "categoria": "carros"
+  },
+  {
+    "id": "48",
+    "nome": "Renault",
+    "categoria": "carros"
+  },
+  {
+    "id": "195",
+    "nome": "Rolls-Royce",
+    "categoria": "carros"
+  },
+  {
+    "id": "49",
+    "nome": "Rover",
+    "categoria": "carros"
+  },
+  {
+    "id": "50",
+    "nome": "Saab",
+    "categoria": "carros"
+  },
+  {
+    "id": "51",
+    "nome": "Saturn",
+    "categoria": "carros"
+  },
+  {
+    "id": "52",
+    "nome": "Seat",
+    "categoria": "carros"
+  },
+  {
+    "id": "247",
+    "nome": "SERES",
+    "categoria": "carros"
+  },
+  {
+    "id": "183",
+    "nome": "SHINERAY",
+    "categoria": "carros"
+  },
+  {
+    "id": "157",
+    "nome": "smart",
+    "categoria": "carros"
+  },
+  {
+    "id": "125",
+    "nome": "SSANGYONG",
+    "categoria": "carros"
+  },
+  {
+    "id": "54",
+    "nome": "Subaru",
+    "categoria": "carros"
+  },
+  {
+    "id": "55",
+    "nome": "Suzuki",
+    "categoria": "carros"
+  },
+  {
+    "id": "165",
+    "nome": "TAC",
+    "categoria": "carros"
+  },
+  {
+    "id": "56",
+    "nome": "Toyota",
+    "categoria": "carros"
+  },
+  {
+    "id": "57",
+    "nome": "Troller",
+    "categoria": "carros"
+  },
+  {
+    "id": "58",
+    "nome": "Volvo",
+    "categoria": "carros"
+  },
+  {
+    "id": "59",
+    "nome": "VW - VolksWagen",
+    "categoria": "carros"
+  },
+  {
+    "id": "163",
+    "nome": "Wake",
+    "categoria": "carros"
+  },
+  {
+    "id": "120",
+    "nome": "Walk",
+    "categoria": "carros"
+  },
+  {
+    "id": "253",
+    "nome": "ZEEKR",
+    "categoria": "carros"
+  },
+   {
+    "id": "60",
+    "nome": "ADLY",
+    "categoria": "motos"
+  },
+  {
+    "id": "61",
+    "nome": "AGRALE",
+    "categoria": "motos"
+  },
+  {
+    "id": "131",
+    "nome": "AMAZONAS",
+    "categoria": "motos"
+  },
+  {
+    "id": "62",
+    "nome": "APRILIA",
+    "categoria": "motos"
+  },
+  {
+    "id": "63",
+    "nome": "ATALA",
+    "categoria": "motos"
+  },
+  {
+    "id": "216",
+    "nome": "AVELLOZ",
+    "categoria": "motos"
+  },
+  {
+    "id": "64",
+    "nome": "BAJAJ",
+    "categoria": "motos"
+  },
+  {
+    "id": "205",
+    "nome": "BEE",
+    "categoria": "motos"
+  },
+  {
+    "id": "162",
+    "nome": "Benelli",
+    "categoria": "motos"
+  },
+  {
+    "id": "65",
+    "nome": "BETA",
+    "categoria": "motos"
+  },
+  {
+    "id": "66",
+    "nome": "BIMOTA",
+    "categoria": "motos"
+  },
+  {
+    "id": "67",
+    "nome": "BMW",
+    "categoria": "motos"
+  },
+  {
+    "id": "68",
+    "nome": "BRANDY",
+    "categoria": "motos"
+  },
+  {
+    "id": "130",
+    "nome": "BRAVA",
+    "categoria": "motos"
+  },
+  {
+    "id": "150",
+    "nome": "BRP",
+    "categoria": "motos"
+  },
+  {
+    "id": "117",
+    "nome": "BUELL",
+    "categoria": "motos"
+  },
+  {
+    "id": "155",
+    "nome": "BUENO",
+    "categoria": "motos"
+  },
+  {
+    "id": "212",
+    "nome": "BULL",
+    "categoria": "motos"
+  },
+  {
+    "id": "69",
+    "nome": "byCristo",
+    "categoria": "motos"
+  },
+  {
+    "id": "70",
+    "nome": "CAGIVA",
+    "categoria": "motos"
+  },
+  {
+    "id": "71",
+    "nome": "CALOI",
+    "categoria": "motos"
+  },
+  {
+    "id": "72",
+    "nome": "DAELIM",
+    "categoria": "motos"
+  },
+  {
+    "id": "145",
+    "nome": "DAFRA",
+    "categoria": "motos"
+  },
+  {
+    "id": "137",
+    "nome": "DAYANG",
+    "categoria": "motos"
+  },
+  {
+    "id": "142",
+    "nome": "DAYUN",
+    "categoria": "motos"
+  },
+  {
+    "id": "73",
+    "nome": "DERBI",
+    "categoria": "motos"
+  },
+  {
+    "id": "74",
+    "nome": "DUCATI",
+    "categoria": "motos"
+  },
+  {
+    "id": "75",
+    "nome": "EMME",
+    "categoria": "motos"
+  },
+  {
+    "id": "248",
+    "nome": "FEVER",
+    "categoria": "motos"
+  },
+  {
+    "id": "132",
+    "nome": "FOX",
+    "categoria": "motos"
+  },
+  {
+    "id": "209",
+    "nome": "FUSCO MOTOSEGURA",
+    "categoria": "motos"
+  },
+  {
+    "id": "128",
+    "nome": "FYM",
+    "categoria": "motos"
+  },
+  {
+    "id": "143",
+    "nome": "GARINNI",
+    "categoria": "motos"
+  },
+  {
+    "id": "76",
+    "nome": "GAS GAS",
+    "categoria": "motos"
+  },
+  {
+    "id": "133",
+    "nome": "GREEN",
+    "categoria": "motos"
+  },
+  {
+    "id": "138",
+    "nome": "HAOBAO",
+    "categoria": "motos"
+  },
+  {
+    "id": "203",
+    "nome": "HAOJUE",
+    "categoria": "motos"
+  },
+  {
+    "id": "77",
+    "nome": "HARLEY-DAVIDSON",
+    "categoria": "motos"
+  },
+  {
+    "id": "78",
+    "nome": "HARTFORD",
+    "categoria": "motos"
+  },
+  {
+    "id": "79",
+    "nome": "HERO",
+    "categoria": "motos"
+  },
+  {
+    "id": "80",
+    "nome": "HONDA",
+    "categoria": "motos"
+  },
+  {
+    "id": "81",
+    "nome": "HUSABERG",
+    "categoria": "motos"
+  },
+  {
+    "id": "82",
+    "nome": "HUSQVARNA",
+    "categoria": "motos"
+  },
+  {
+    "id": "202",
+    "nome": "INDIAN",
+    "categoria": "motos"
+  },
+  {
+    "id": "158",
+    "nome": "IROS",
+    "categoria": "motos"
+  },
+  {
+    "id": "141",
+    "nome": "JIAPENG VOLCANO",
+    "categoria": "motos"
+  },
+  {
+    "id": "174",
+    "nome": "JOHNNYPAG",
+    "categoria": "motos"
+  },
+  {
+    "id": "151",
+    "nome": "JONNY",
+    "categoria": "motos"
+  },
+  {
+    "id": "129",
+    "nome": "KAHENA",
+    "categoria": "motos"
+  },
+  {
+    "id": "118",
+    "nome": "KASINSKI",
+    "categoria": "motos"
+  },
+  {
+    "id": "85",
+    "nome": "KAWASAKI",
+    "categoria": "motos"
+  },
+  {
+    "id": "87",
+    "nome": "KTM",
+    "categoria": "motos"
+  },
+  {
+    "id": "204",
+    "nome": "KYMCO",
+    "categoria": "motos"
+  },
+  {
+    "id": "159",
+    "nome": "LANDUM",
+    "categoria": "motos"
+  },
+  {
+    "id": "88",
+    "nome": "L'AQUILA",
+    "categoria": "motos"
+  },
+  {
+    "id": "89",
+    "nome": "LAVRALE",
+    "categoria": "motos"
+  },
+  {
+    "id": "139",
+    "nome": "LERIVO",
+    "categoria": "motos"
+  },
+  {
+    "id": "258",
+    "nome": "LEVA",
+    "categoria": "motos"
+  },
+  {
+    "id": "178",
+    "nome": "LIFAN",
+    "categoria": "motos"
+  },
+  {
+    "id": "148",
+    "nome": "Lon-V",
+    "categoria": "motos"
+  },
+  {
+    "id": "175",
+    "nome": "MAGRÃO TRICICLOS",
+    "categoria": "motos"
+  },
+  {
+    "id": "146",
+    "nome": "Malaguti",
+    "categoria": "motos"
+  },
+  {
+    "id": "126",
+    "nome": "MIZA",
+    "categoria": "motos"
+  },
+  {
+    "id": "259",
+    "nome": "Mobílli",
+    "categoria": "motos"
+  },
+  {
+    "id": "90",
+    "nome": "MOTO GUZZI",
+    "categoria": "motos"
+  },
+  {
+    "id": "201",
+    "nome": "MOTOCAR",
+    "categoria": "motos"
+  },
+  {
+    "id": "255",
+    "nome": "MOTOMORINI",
+    "categoria": "motos"
+  },
+  {
+    "id": "200",
+    "nome": "MOTORINO",
+    "categoria": "motos"
+  },
+  {
+    "id": "160",
+    "nome": "MRX",
+    "categoria": "motos"
+  },
+  {
+    "id": "91",
+    "nome": "MV AGUSTA",
+    "categoria": "motos"
+  },
+  {
+    "id": "92",
+    "nome": "MVK",
+    "categoria": "motos"
+  },
+  {
+    "id": "239",
+    "nome": "NIU",
+    "categoria": "motos"
+  },
+  {
+    "id": "93",
+    "nome": "ORCA",
+    "categoria": "motos"
+  },
+  {
+    "id": "164",
+    "nome": "PEGASSI",
+    "categoria": "motos"
+  },
+  {
+    "id": "94",
+    "nome": "PEUGEOT",
+    "categoria": "motos"
+  },
+  {
+    "id": "95",
+    "nome": "PIAGGIO",
+    "categoria": "motos"
+  },
+  {
+    "id": "210",
+    "nome": "POLARIS",
+    "categoria": "motos"
+  },
+  {
+    "id": "173",
+    "nome": "REGAL RAPTOR",
+    "categoria": "motos"
+  },
+  {
+    "id": "198",
+    "nome": "RIGUETE",
+    "categoria": "motos"
+  },
+  {
+    "id": "192",
+    "nome": "Royal Enfield",
+    "categoria": "motos"
+  },
+  {
+    "id": "96",
+    "nome": "SANYANG",
+    "categoria": "motos"
+  },
+  {
+    "id": "134",
+    "nome": "SHINERAY",
+    "categoria": "motos"
+  },
+  {
+    "id": "97",
+    "nome": "SIAMOTO",
+    "categoria": "motos"
+  },
+  {
+    "id": "98",
+    "nome": "SUNDOWN",
+    "categoria": "motos"
+  },
+  {
+    "id": "237",
+    "nome": "SUPER SOCO",
+    "categoria": "motos"
+  },
+  {
+    "id": "99",
+    "nome": "SUZUKI",
+    "categoria": "motos"
+  },
+  {
+    "id": "176",
+    "nome": "TARGOS",
+    "categoria": "motos"
+  },
+  {
+    "id": "187",
+    "nome": "TIGER",
+    "categoria": "motos"
+  },
+  {
+    "id": "119",
+    "nome": "TRAXX",
+    "categoria": "motos"
+  },
+  {
+    "id": "100",
+    "nome": "TRIUMPH",
+    "categoria": "motos"
+  },
+  {
+    "id": "244",
+    "nome": "Ventane Motors",
+    "categoria": "motos"
+  },
+  {
+    "id": "180",
+    "nome": "VENTO",
+    "categoria": "motos"
+  },
+  {
+    "id": "256",
+    "nome": "VESPA",
+    "categoria": "motos"
+  },
+  {
+    "id": "215",
+    "nome": "VOLTZ",
+    "categoria": "motos"
+  },
+  {
+    "id": "243",
+    "nome": "WATTS",
+    "categoria": "motos"
+  },
+  {
+    "id": "135",
+    "nome": "WUYANG",
+    "categoria": "motos"
+  },
+  {
+    "id": "101",
+    "nome": "YAMAHA",
+    "categoria": "motos"
+  },
+  {
+    "id": "242",
+    "nome": "ZONTES",
+    "categoria": "motos"
+  },
+  {
+    "nome": "AGRALE",
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "ARROW"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "BEPOBUS"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "CHEVROLET"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "CICCOBUS"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "DAF"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "EFFA-JMC"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "FIAT"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "FORD"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "FOTON"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "GMC"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "HYUNDAI"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "IVECO"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "JAC"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "MAN"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "MARCOPOLO"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "MASCARELLO"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "MAXIBUS"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "MERCEDES-BENZ"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "NAVISTAR"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "NEOBUS"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "PUMA-ALFA"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "SAAB-SCANIA"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "SCANIA"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "SHACMAN"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "SINOTRUK"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "VOLKSWAGEN"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "VOLVO"  ,
+    "categoria": "caminhoes"
+  },
+  {
+    "nome": "WALKBUS",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "102",
+    "nome": "AGRALE",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "257",
+    "nome": "ARROW",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "206",
+    "nome": "BEPOBUS",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "103",
+    "nome": "CHEVROLET",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "121",
+    "nome": "CICCOBUS",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "197",
+    "nome": "DAF",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "179",
+    "nome": "EFFA-JMC",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "104",
+    "nome": "FIAT",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "105",
+    "nome": "FORD",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "191",
+    "nome": "FOTON",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "106",
+    "nome": "GMC",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "181",
+    "nome": "HYUNDAI",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "122",
+    "nome": "IVECO",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "188",
+    "nome": "JAC",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "184",
+    "nome": "MAN",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "108",
+    "nome": "MARCOPOLO",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "196",
+    "nome": "MASCARELLO",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "194",
+    "nome": "MAXIBUS",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "109",
+    "nome": "MERCEDES-BENZ",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "110",
+    "nome": "NAVISTAR",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "111",
+    "nome": "NEOBUS",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "112",
+    "nome": "PUMA-ALFA",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "113",
+    "nome": "SAAB-SCANIA",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "114",
+    "nome": "SCANIA",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "193",
+    "nome": "SHACMAN",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "166",
+    "nome": "SINOTRUK",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "115",
+    "nome": "VOLKSWAGEN",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "116",
+    "nome": "VOLVO",
+    "categoria": "caminhoes"
+  },
+  {
+    "id": "144",
+    "nome": "WALKBUS",
+    "categoria": "caminhoes"
+  }
+
+]

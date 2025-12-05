@@ -1,0 +1,147 @@
+[
+  {
+    "code": "102",
+    "name": "AGRALE",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "257",
+    "name": "ARROW",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "206",
+    "name": "BEPOBUS",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "103",
+    "name": "CHEVROLET",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "121",
+    "name": "CICCOBUS",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "197",
+    "name": "DAF",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "179",
+    "name": "EFFA-JMC",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "104",
+    "name": "FIAT",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "105",
+    "name": "FORD",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "191",
+    "name": "FOTON",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "106",
+    "name": "GMC",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "181",
+    "name": "HYUNDAI",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "122",
+    "name": "IVECO",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "188",
+    "name": "JAC",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "184",
+    "name": "MAN",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "108",
+    "name": "MARCOPOLO",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "196",
+    "name": "MASCARELLO",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "194",
+    "name": "MAXIBUS",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "109",
+    "name": "MERCEDES-BENZ",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "110",
+    "name": "NAVISTAR",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "111",
+    "name": "NEOBUS",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "112",
+    "name": "PUMA-ALFA",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "113",
+    "name": "SAAB-SCANIA",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "114",
+    "name": "SCANIA",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "193",
+    "name": "SHACMAN",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "166",
+    "name": "SINOTRUK",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "115",
+    "name": "VOLKSWAGEN",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "116",
+    "name": "VOLVO",
+    "categoria": "caminhoes"
+  },
+  {
+    "code": "144",
+    "name": "WALKBUS",
+    "categoria": "caminhoes"
+  }
+]

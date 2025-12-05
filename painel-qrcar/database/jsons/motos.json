@@ -1,0 +1,492 @@
+[
+  {
+    "code": "60",
+    "name": "ADLY",
+    "categoria": "motos"
+  },
+  {
+    "code": "61",
+    "name": "AGRALE",
+    "categoria": "motos"
+  },
+  {
+    "code": "131",
+    "name": "AMAZONAS",
+    "categoria": "motos"
+  },
+  {
+    "code": "62",
+    "name": "APRILIA",
+    "categoria": "motos"
+  },
+  {
+    "code": "63",
+    "name": "ATALA",
+    "categoria": "motos"
+  },
+  {
+    "code": "216",
+    "name": "AVELLOZ",
+    "categoria": "motos"
+  },
+  {
+    "code": "64",
+    "name": "BAJAJ",
+    "categoria": "motos"
+  },
+  {
+    "code": "205",
+    "name": "BEE",
+    "categoria": "motos"
+  },
+  {
+    "code": "162",
+    "name": "Benelli",
+    "categoria": "motos"
+  },
+  {
+    "code": "65",
+    "name": "BETA",
+    "categoria": "motos"
+  },
+  {
+    "code": "66",
+    "name": "BIMOTA",
+    "categoria": "motos"
+  },
+  {
+    "code": "67",
+    "name": "BMW",
+    "categoria": "motos"
+  },
+  {
+    "code": "68",
+    "name": "BRANDY",
+    "categoria": "motos"
+  },
+  {
+    "code": "130",
+    "name": "BRAVA",
+    "categoria": "motos"
+  },
+  {
+    "code": "150",
+    "name": "BRP",
+    "categoria": "motos"
+  },
+  {
+    "code": "117",
+    "name": "BUELL",
+    "categoria": "motos"
+  },
+  {
+    "code": "155",
+    "name": "BUENO",
+    "categoria": "motos"
+  },
+  {
+    "code": "212",
+    "name": "BULL",
+    "categoria": "motos"
+  },
+  {
+    "code": "69",
+    "name": "byCristo",
+    "categoria": "motos"
+  },
+  {
+    "code": "70",
+    "name": "CAGIVA",
+    "categoria": "motos"
+  },
+  {
+    "code": "71",
+    "name": "CALOI",
+    "categoria": "motos"
+  },
+  {
+    "code": "72",
+    "name": "DAELIM",
+    "categoria": "motos"
+  },
+  {
+    "code": "145",
+    "name": "DAFRA",
+    "categoria": "motos"
+  },
+  {
+    "code": "137",
+    "name": "DAYANG",
+    "categoria": "motos"
+  },
+  {
+    "code": "142",
+    "name": "DAYUN",
+    "categoria": "motos"
+  },
+  {
+    "code": "73",
+    "name": "DERBI",
+    "categoria": "motos"
+  },
+  {
+    "code": "74",
+    "name": "DUCATI",
+    "categoria": "motos"
+  },
+  {
+    "code": "75",
+    "name": "EMME",
+    "categoria": "motos"
+  },
+  {
+    "code": "248",
+    "name": "FEVER",
+    "categoria": "motos"
+  },
+  {
+    "code": "132",
+    "name": "FOX",
+    "categoria": "motos"
+  },
+  {
+    "code": "209",
+    "name": "FUSCO MOTOSEGURA",
+    "categoria": "motos"
+  },
+  {
+    "code": "128",
+    "name": "FYM",
+    "categoria": "motos"
+  },
+  {
+    "code": "143",
+    "name": "GARINNI",
+    "categoria": "motos"
+  },
+  {
+    "code": "76",
+    "name": "GAS GAS",
+    "categoria": "motos"
+  },
+  {
+    "code": "133",
+    "name": "GREEN",
+    "categoria": "motos"
+  },
+  {
+    "code": "138",
+    "name": "HAOBAO",
+    "categoria": "motos"
+  },
+  {
+    "code": "203",
+    "name": "HAOJUE",
+    "categoria": "motos"
+  },
+  {
+    "code": "77",
+    "name": "HARLEY-DAVIDSON",
+    "categoria": "motos"
+  },
+  {
+    "code": "78",
+    "name": "HARTFORD",
+    "categoria": "motos"
+  },
+  {
+    "code": "79",
+    "name": "HERO",
+    "categoria": "motos"
+  },
+  {
+    "code": "80",
+    "name": "HONDA",
+    "categoria": "motos"
+  },
+  {
+    "code": "81",
+    "name": "HUSABERG",
+    "categoria": "motos"
+  },
+  {
+    "code": "82",
+    "name": "HUSQVARNA",
+    "categoria": "motos"
+  },
+  {
+    "code": "202",
+    "name": "INDIAN",
+    "categoria": "motos"
+  },
+  {
+    "code": "158",
+    "name": "IROS",
+    "categoria": "motos"
+  },
+  {
+    "code": "141",
+    "name": "JIAPENG VOLCANO",
+    "categoria": "motos"
+  },
+  {
+    "code": "174",
+    "name": "JOHNNYPAG",
+    "categoria": "motos"
+  },
+  {
+    "code": "151",
+    "name": "JONNY",
+    "categoria": "motos"
+  },
+  {
+    "code": "129",
+    "name": "KAHENA",
+    "categoria": "motos"
+  },
+  {
+    "code": "118",
+    "name": "KASINSKI",
+    "categoria": "motos"
+  },
+  {
+    "code": "85",
+    "name": "KAWASAKI",
+    "categoria": "motos"
+  },
+  {
+    "code": "87",
+    "name": "KTM",
+    "categoria": "motos"
+  },
+  {
+    "code": "204",
+    "name": "KYMCO",
+    "categoria": "motos"
+  },
+  {
+    "code": "159",
+    "name": "LANDUM",
+    "categoria": "motos"
+  },
+  {
+    "code": "88",
+    "name": "L'AQUILA",
+    "categoria": "motos"
+  },
+  {
+    "code": "89",
+    "name": "LAVRALE",
+    "categoria": "motos"
+  },
+  {
+    "code": "139",
+    "name": "LERIVO",
+    "categoria": "motos"
+  },
+  {
+    "code": "258",
+    "name": "LEVA",
+    "categoria": "motos"
+  },
+  {
+    "code": "178",
+    "name": "LIFAN",
+    "categoria": "motos"
+  },
+  {
+    "code": "148",
+    "name": "Lon-V",
+    "categoria": "motos"
+  },
+  {
+    "code": "175",
+    "name": "MAGRÃO TRICICLOS",
+    "categoria": "motos"
+  },
+  {
+    "code": "146",
+    "name": "Malaguti",
+    "categoria": "motos"
+  },
+  {
+    "code": "126",
+    "name": "MIZA",
+    "categoria": "motos"
+  },
+  {
+    "code": "259",
+    "name": "Mobílli",
+    "categoria": "motos"
+  },
+  {
+    "code": "90",
+    "name": "MOTO GUZZI",
+    "categoria": "motos"
+  },
+  {
+    "code": "201",
+    "name": "MOTOCAR",
+    "categoria": "motos"
+  },
+  {
+    "code": "255",
+    "name": "MOTOMORINI",
+    "categoria": "motos"
+  },
+  {
+    "code": "200",
+    "name": "MOTORINO",
+    "categoria": "motos"
+  },
+  {
+    "code": "160",
+    "name": "MRX",
+    "categoria": "motos"
+  },
+  {
+    "code": "91",
+    "name": "MV AGUSTA",
+    "categoria": "motos"
+  },
+  {
+    "code": "92",
+    "name": "MVK",
+    "categoria": "motos"
+  },
+  {
+    "code": "239",
+    "name": "NIU",
+    "categoria": "motos"
+  },
+  {
+    "code": "93",
+    "name": "ORCA",
+    "categoria": "motos"
+  },
+  {
+    "code": "164",
+    "name": "PEGASSI",
+    "categoria": "motos"
+  },
+  {
+    "code": "94",
+    "name": "PEUGEOT",
+    "categoria": "motos"
+  },
+  {
+    "code": "95",
+    "name": "PIAGGIO",
+    "categoria": "motos"
+  },
+  {
+    "code": "210",
+    "name": "POLARIS",
+    "categoria": "motos"
+  },
+  {
+    "code": "173",
+    "name": "REGAL RAPTOR",
+    "categoria": "motos"
+  },
+  {
+    "code": "198",
+    "name": "RIGUETE",
+    "categoria": "motos"
+  },
+  {
+    "code": "192",
+    "name": "Royal Enfield",
+    "categoria": "motos"
+  },
+  {
+    "code": "96",
+    "name": "SANYANG",
+    "categoria": "motos"
+  },
+  {
+    "code": "134",
+    "name": "SHINERAY",
+    "categoria": "motos"
+  },
+  {
+    "code": "97",
+    "name": "SIAMOTO",
+    "categoria": "motos"
+  },
+  {
+    "code": "98",
+    "name": "SUNDOWN",
+    "categoria": "motos"
+  },
+  {
+    "code": "237",
+    "name": "SUPER SOCO",
+    "categoria": "motos"
+  },
+  {
+    "code": "99",
+    "name": "SUZUKI",
+    "categoria": "motos"
+  },
+  {
+    "code": "176",
+    "name": "TARGOS",
+    "categoria": "motos"
+  },
+  {
+    "code": "187",
+    "name": "TIGER",
+    "categoria": "motos"
+  },
+  {
+    "code": "119",
+    "name": "TRAXX",
+    "categoria": "motos"
+  },
+  {
+    "code": "100",
+    "name": "TRIUMPH",
+    "categoria": "motos"
+  },
+  {
+    "code": "244",
+    "name": "Ventane Motors",
+    "categoria": "motos"
+  },
+  {
+    "code": "180",
+    "name": "VENTO",
+    "categoria": "motos"
+  },
+  {
+    "code": "256",
+    "name": "VESPA",
+    "categoria": "motos"
+  },
+  {
+    "code": "215",
+    "name": "VOLTZ",
+    "categoria": "motos"
+  },
+  {
+    "code": "243",
+    "name": "WATTS",
+    "categoria": "motos"
+  },
+  {
+    "code": "135",
+    "name": "WUYANG",
+    "categoria": "motos"
+  },
+  {
+    "code": "101",
+    "name": "YAMAHA",
+    "categoria": "motos"
+  },
+  {
+    "code": "242",
+    "name": "ZONTES",
+    "categoria": "motos"
+  }
+]
